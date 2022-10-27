@@ -47,7 +47,7 @@ Tables in the wiki:
 
 
 <div align="center">
-      <a href="https://www.youtube.com/watch?v=xFxR33JI4dg">
-         <img src="https://studio.youtube.com/video/xFxR33JI4dg.jpg" style="width:50%;">
+      <a href="https://www.youtube.com/watch?v=WbnG3eAGb6Y">
+         <img src="https://img.youtube.com/vi/WbnG3eAGb6Y.jpg" style="width:100%;">
       </a>
 </div>
